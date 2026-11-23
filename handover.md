@@ -1912,3 +1912,53 @@ HTML 120/120, JSON-LD 332블록, 죽은링크 0, sitemap 120, llms 116 URL 죽�
 
 ## 현재 상태
 - 툴 45 / 블로그 48 / 프로젝트 20 / 허브 3 / 루트 4 = **120개 파일** (sitemap 120)
+
+---
+
+# 2026-11-23 세션 (GSC 11-23 + Bing Keyword/PageTraffic 11-23 + GA 10-26~11-22)
+
+## 데이터 판독 — 지난주 보강 2건이 바로 반응
+| 페이지 | 노출(11-16) | 클릭 |
+|---|---|---|
+| contractor-cost-calculator | 221(187) | 5(4) |
+| **1-2-vs-5-8-drywall** | **191**(85) | **6**(2) |
+| **how-many-coats-of-primer** | **149**(57) | **9**(2), CTR 6% |
+| square-footage | 108 | 4 |
+| grout-calculator | 86(54) | 1 (CTR 1.2% — 낮음) |
+| how-much-primer-do-i-need | 59 | 0 |
+| **how-much-does-a-gallon-of-paint-cost** | **54**(15) | 1 |
+| carpet | 53 | 3 |
+| projects/how-to-install-lvp-flooring | 38(21) | 0 |
+| christmas-lights | 18(7) | 1 |
+- **11-16에 보강한 drywall·primer-coats 두 글이 1주 만에 노출 2.2~2.6배, 클릭 4~4.5배.** "빙에서 노출 오르는 글에 쿼리 각도 섹션 추가" 패턴 유효 확인.
+- GA: 활성 204, **bing organic 25명(14→25)**, yahoo 7, ddg 5. 페이지 조회 1~2위가 drywall 11·primer-coats 11. Ashburn/Singapore 크롤러성 유입 여전.
+- 구글: 정지(변화 없음).
+
+## 실행 (같은 패턴: 노출 급증 중인 페이지에 실측 쿼리 각도 보강)
+### 1) `blog/how-much-does-a-gallon-of-paint-cost.html` (수익화 1순위 — 구매 의도 페이지)
+쿼리: `how much is a gallon of paint`(순위 3.4, 클릭), `cheap/cheapest gallon`, `premium gallon`, `cost per gallon` 등.
+- 섹션 "What a Gallon Really Costs on the Wall": 12x12 방(벽 약 350 sq ft) 기준 **등급별 실제 커버리지·코트 수·구매 갤런·방 1개 비용** 표 —
+  예산 $60~80 / 중급 약 $70 / 프리미엄 $60~120 → "캔 가격은 3배, 방 비용은 거의 같다". 큰 색 변경·주방·아이방에서 프리미엄이 이기는 이유, 세일(기존 표의 SW 세일가와 일치).
+- 가격은 글의 기존 등급 표 수치만 사용(새 가격 주장 없음). FAQ 2개(가장 싼 갤런, 프리미엄 가치), dateModified 11-23.
+### 2) `projects/how-to-install-lvp-flooring.html`
+쿼리: `how do you lay lvp diy beginner`, `random horizontal lvp install`, `lvp straightlay`, `lay lvp in closet or pantry`, `where to start installing lvp`, `install lvp short end`.
+- 섹션 "Layout Questions Beginners Ask": 시작 벽·스트링 라인·스크라이브, 랜덤 스태거(H-조인트·계단 패턴 회피, 여러 박스 섞기), 단부 체결 방식(앵글-앵글 vs 드롭락, 탭핑 방법),
+  옷장·팬트리·문턱 연속 시공(제품별 최대 연속 길이 — 수치 단정 안 함), LVP 레이아웃 계산기 링크. FAQ 2개, Article에 dateModified 추가.
+### 3) `blog/1-2-vs-5-8-drywall.html` 추가 보강
+쿼리 `5/8 drywall`(5), `5/8 drywall what is it used for`, `drywall comes in 5/8 and 1/2 only?` → 섹션 "Other Drywall Thicknesses"(1/4·3/8·3/4 용도) + FAQ 2개.
+
+## 남겨둔 것
+- grout-calculator CTR 1.2%(86노출) — 타이틀/설명 개선 후보. 이번엔 콘텐츠 우선으로 보류.
+- how-much-primer-do-i-need(59노출, 클릭 0) — 프라이머 계산기 쪽으로 의도 분산 중일 수 있음, 다음 주 재확인.
+
+## 검증
+HTML 120/120, JSON-LD 332블록, 죽은링크 0, sitemap 120, llms 116 URL 죽은링크 0, **계산기 45/45 jsdom**, 7-gram 최고 1.8%(LVP ↔ 원목 시공 프로젝트).
+
+## 다음 세션 지침
+1. 이번 3개 페이지(paint cost·LVP·drywall) 빙 노출·클릭 변화.
+2. grout CTR 개선 여부 판단, how-much-primer 글 클릭 0 원인 확인.
+3. 크리스마스 조명 시즌(12월 초 정점).
+4. 미대응(누적): 원형 화단(미터), 커튼 패널 폭, 매스틱/씬셋, 데크 인건비, 벽지 시작 위치, DensShield.
+
+## 현재 상태
+- 툴 45 / 블로그 48 / 프로젝트 20 / 허브 3 / 루트 4 = **120개 파일** (sitemap 120)
