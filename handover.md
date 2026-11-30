@@ -1962,3 +1962,47 @@ HTML 120/120, JSON-LD 332블록, 죽은링크 0, sitemap 120, llms 116 URL 죽�
 
 ## 현재 상태
 - 툴 45 / 블로그 48 / 프로젝트 20 / 허브 3 / 루트 4 = **120개 파일** (sitemap 120)
+
+---
+
+# 2026-11-30 세션 (GSC 11-30 + Bing Keyword/PageTraffic 11-30 + GA 11-02~11-29)
+
+## 데이터 판독 — 노출은 계속 급증, CTR은 하락
+| 페이지 | 노출(11-23) | 클릭 | CTR |
+|---|---|---|---|
+| 1-2-vs-5-8-drywall | **356**(191) | 7(6) | 1.97%(3.1%) |
+| how-many-coats-of-primer | **304**(149) | 10(9) | 3.29%(6.0%) |
+| contractor-cost-calculator | 233(221) | 6 | 2.6% |
+| grout-calculator | 95(86) | 1 | **1.05%** |
+| how-much-does-a-gallon-of-paint-cost | **94**(54) | 2 | 2.1% |
+| cement-board-vs-greenboard | 32(20) | 0 | — |
+| deck-size-calculator | 10 | 4 | 40% |
+- 해석: 보강으로 더 넓은 쿼리(`5/8 drywall` 16노출, `5/8 vs 1/2`, `how many coats of primer` 7)에 노출되면서 CTR 희석. → **이번 주는 CTR(타이틀·설명) 손질 + 새 쿼리 각도 보강.**
+- GA: 활성 248, **bing organic 32**(25→32), yahoo 10, ddg 6. Singapore 37·Ashburn 17 등 크롤러성 계속.
+- 구글: 정지.
+
+## 실행
+### 1) 타이틀/설명 (CTR 대응)
+- drywall `<title>`·og·twitter: "5/8" vs. 1/2" Drywall: Weight, Fire Rating, Ceilings & When to Use Each" (H1·브레드크럼·Article headline은 유지), 설명에 수치(2.2 lb/sq ft, 70 lb/장, 24" 천장).
+- grout-calculator 타이틀: "Grout Calculator — Pounds & Bags by Tile Size and Joint Width", 설명에 **부분 배치 물 비율**(경쟁 도구에 없는 출력) 명시.
+- primer-coats 설명: 답 먼저("보통 기존 도막 위 1코트, 신규 석고보드 2코트, 그 위 페인트 2코트").
+- **버그 발견·수정: og:title/twitter:title에 인치 기호 `"`가 이스케이프 안 돼 속성이 깨져 있었음**(drywall, how-deep-raised-bed 2페이지). `&quot;`로 교정.
+  validate.py에 meta 속성 무결성 검사 추가(재발 방지). **제목에 인치 `"` 쓸 때 메타 속성은 반드시 `&quot;`.**
+### 2) `blog/contractor-labor-cost-per-day-and-square-foot.html` — "같은 일 견적이 3배 차이 나는 이유"
+쿼리: `why do some contractors quote $3 per square foot while others quote $15`, `$90 per foot vs $35`, `installers quote per square foot while others charge hourly`, `labour quotation per day vs per sq ft`, `charge per hole instead of per square foot`.
+범위(철거·폐기·보수), 인건비만 vs 자재 포함, 단위 차이(바닥 vs 벽 면적, 개당·홀당), 최소비, 면허·보험·보증, 일정 → 같은 단위로 맞춰 비교 + contractor 계산기 job-size 모드 링크. FAQ 2개.
+### 3) `blog/cement-board-vs-greenboard-shower-tile.html`
+쿼리: `can i cement board over the greenboard before tiling in a shower`(3, 순위 6), `cement board vs green board 12x24 shower`.
+섹션 "Can You Put Cement Board Over Greenboard?"(비권장 — 습기 트랩, 1/2" 두께로 욕조 플랜지·밸브 트림 문제, 긴 나사 → 샤워 구역은 철거 후 직접 시공)
++ "Large-Format Tile (12x24 and Bigger)"(15" 이상 타일 기판 평탄도 10ft당 1/8", 2ft당 1/16", LHT 모르타르, 백버터링). FAQ 2개.
+
+## 검증
+HTML 120/120, JSON-LD 332블록, 죽은링크 0, sitemap 120, llms 116 URL 죽은링크 0, **meta 깨짐 0**, **계산기 45/45 jsdom**, 7-gram 최고 0.7%.
+
+## 다음 세션 지침
+1. **타이틀 변경 효과**: drywall CTR(1.97%), grout CTR(1.05%), primer-coats CTR 회복 여부. 나빠지면 되돌릴 것(이전 타이틀은 위 기록에 있음).
+2. paint-cost 노출 증가 추이(94) — 수익화 페이지라 계속 우선.
+3. 크리스마스 조명(12월 초 정점), 미대응 누적 목록 유지.
+
+## 현재 상태
+- 툴 45 / 블로그 48 / 프로젝트 20 / 허브 3 / 루트 4 = **120개 파일** (sitemap 120)
