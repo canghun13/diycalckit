@@ -2006,3 +2006,45 @@ HTML 120/120, JSON-LD 332블록, 죽은링크 0, sitemap 120, llms 116 URL 죽�
 
 ## 현재 상태
 - 툴 45 / 블로그 48 / 프로젝트 20 / 허브 3 / 루트 4 = **120개 파일** (sitemap 120)
+
+---
+
+# 2026-12-07 세션 (GSC 12-07 + Bing Keyword/PageTraffic 12-07 + GA 11-09~12-06)
+
+## 데이터 판독
+| 페이지 | 노출(11-30) | 클릭 | CTR |
+|---|---|---|---|
+| 1-2-vs-5-8-drywall | 464(356) | 8(7) | 1.72%(1.97) |
+| how-many-coats-of-primer | 367(304) | **13**(10) | 3.54%(3.29) ↑ |
+| contractor-cost-calculator | 231 | **8**(6) | 3.46% ↑ |
+| how-much-does-a-gallon-of-paint-cost | **129**(94) | 2 | **1.55%** |
+| grout-calculator | 103 | 1 | 0.97% |
+| **christmas-lights-calculator** | **71**(25) | 1 | **1.41%** |
+- 11-30 타이틀 변경 효과: primer-coats CTR 소폭 회복, drywall·grout은 아직 하락/정체 — 빙 스니펫 반영에 시간 필요, 1주 더 관찰(되돌리기 판단은 12-14).
+- GA: bing 27, yahoo 12, ddg 6. Singapore 41 크롤러성.
+- 구글: 정지.
+
+## 실행 (CTR 낮은 시즌·수익 페이지 우선)
+### 1) `tools/christmas-lights-calculator.html` (12월 시즌 정점, 노출 3배)
+- 타이틀 "Christmas Lights Calculator — Feet & Strands for Roof, Windows, Doors & Tree", 설명에 즉답(문 16ft, 4x6 창 20ft, 7ft 트리 약 700구).
+- 섹션 "Quick Answers: Feet of Lights for Common Spots": 표준문·창(3x5, 4x6)·슬라이딩도어·차고문(단/쌍)·8x10 창고·7ft 트리 → 실측 길이, 미니(33ft)/C9(25ft) 세트 수.
+  전구 수↔길이 환산(300구 4" = 100ft, 6" = 150ft), 인치→피트(220in ≈ 18ft). 빙 쿼리 그대로 대응(`double window`, `sliding glass door`, `300 christmas lights`, `220 inches`, `garage door`, `shed`).
+- 기존 비교표 오류 교정: "End-to-end runs 3-5 strands" → 미니 약 3세트 / C9 2~3세트(계산기 기본값과 일치).
+- FAQ 2개 추가.
+### 2) `blog/how-much-does-a-gallon-of-paint-cost.html` 타이틀/설명
+"How Much Is a Gallon of Paint? $15–$75 by Tier & Brand (2026)" — 최다 쿼리 `how much is a gallon of paint`(12노출, 순위 4) 문구 + 가격 범위를 타이틀에. 설명에 등급별 가격·브랜드명.
+(이전: "How Much Does a Gallon of Paint Cost? (2026 Price Guide)")
+
+## 작업 환경
+- 컨테이너 교체로 스크래치 폴더 소실 → 검증 스크립트를 `/home/claude/vt/`(validate.py, tooltest.js, jsdom)로 재작성. validate.py에 meta 속성 검사 포함.
+
+## 검증
+HTML 120/120, JSON-LD 332블록, 죽은링크 0, sitemap 120, llms 116 URL 죽은링크 0, meta 깨짐 0, **계산기 45/45 jsdom**.
+
+## 다음 세션 지침
+1. **12-14: 11-30 타이틀 변경(drywall·grout·primer-coats) 판정** — CTR 계속 하락이면 drywall은 이전 타이틀로 복귀.
+2. 크리스마스 조명·페인트 가격 타이틀 효과.
+3. 시즌 전환 대비: 1월은 실내 리모델(페인트·바닥·욕실) 계획 수요 — contractor·paint 클러스터 유지.
+
+## 현재 상태
+- 툴 45 / 블로그 48 / 프로젝트 20 / 허브 3 / 루트 4 = **120개 파일** (sitemap 120)
