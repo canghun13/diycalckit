@@ -2048,3 +2048,33 @@ HTML 120/120, JSON-LD 332블록, 죽은링크 0, sitemap 120, llms 116 URL 죽�
 
 ## 현재 상태
 - 툴 45 / 블로그 48 / 프로젝트 20 / 허브 3 / 루트 4 = **120개 파일** (sitemap 120)
+
+---
+# 2026-12-14 세션
+
+## 데이터 요약 (빙 중심, 구글 정지 지속 — 마지막 크롤 07-21)
+- 11-30 타이틀 변경 판정: primer-coats CTR 3.68%(16클릭) → 유지 / paint gallon CTR 1.55→1.76% → 유지 / 크리스마스 71→109노출, CTR 1.41→1.83% → 유지.
+- drywall CTR 1.72→1.54% 하락 → **이전 타이틀로 복귀**. grout 103→93노출, CTR 약 1% → **"How Much Grout Do I Need?" 문구 복원한 혼합 타이틀**.
+- contractor 207노출/7클릭(최대 클릭 페이지 유지). 페인트 방 비용 쿼리 다수(`cost to paint 12x12x8 room` 클릭, `how much does a painter charge to paint rooms`, `350 sq foot room`, `20x17 room`).
+- GA: bing 27, yahoo 11, ddg 7. Singapore 50 크롤러성.
+
+## 실행
+1. `blog/1-2-vs-5-8-drywall.html` 타이틀 복귀: `1/2" vs. 5/8" Drywall: Which Do You Need for Walls & Ceilings?` (숫자 들어간 설명은 유지).
+2. `tools/grout-calculator.html` 타이틀: `How Much Grout Do I Need? — Grout Calculator (Pounds & Bags)`.
+3. `tools/christmas-lights-calculator.html`: 빠른답 표에 24in 리스(50~100구)·10x12 가제보(44ft, 2세트) 행, 50구 4" 간격 ≈ 16~17ft 문장, FAQ "wreath" 추가(HTML+JSON-LD).
+4. **`tools/paint-cost-calculator.html` 인건비 버그 수정(수익 페이지)**: 기존 계산식이 칠면적당 $3.0/$3.5 → 12x12 방 인건비 약 $1,050로 자체 표($450–750)·블로그·시장가와 모순.
+   → 칠면적(벽, 천장 포함 시 천장 면적 합산)당 **$1.00–$2.00** 범위로 변경, 결과를 범위로 표시(자재 ±10% + 인건비 lo/hi).
+   빠른참조 표를 계산기 출력값으로 재생성(12x12 중급: DIY $125–155, 프로 $460–820, 천장 포함 $645–1,160). "What's Included" 인건비 문단·FAQ 2개(HTML+JSON-LD) 같은 기준으로 수정(벽면적 $1–2 = 바닥면적 약 $2.40–4.80, 벽만).
+5. `blog/contractor-labor-cost-per-day-and-square-foot.html` 12x12 페인트 행 → $350–700, "$2.40–4.80 per sq ft of floor ($1–2 per sq ft of wall)".
+   - contractor 계산기 painting($1.50–3.50/바닥sqft, 벽+천장)은 다중 방·집 전체 용도라 그대로 둠 — 단일 방 기준으로는 낮게 나옴. 손볼 경우 블로그 전체집 행($1.50–2.50)과 함께 판단.
+
+## 검증
+HTML 120/120, JSON-LD 332, 죽은링크 0, sitemap 120, llms 116 죽은링크 0, meta 깨짐 0, 계산기 45/45 jsdom.
+
+## 다음 세션 지침 (12-21)
+1. drywall 복귀 타이틀·grout 혼합 타이틀 CTR 확인.
+2. paint-cost-calculator 노출/클릭 (방 크기 쿼리) — 반응 있으면 방 크기별(10x12, 12x14, 20x17 등) 빠른답 보강.
+3. 크리스마스는 12-25 이후 시즌 종료 — 1월은 실내 리모델(페인트·바닥·욕실) 클러스터에 집중.
+
+## 현재 상태
+- 툴 45 / 블로그 48 / 프로젝트 20 / 허브 3 / 루트 4 = **120개 파일** (sitemap 120)
