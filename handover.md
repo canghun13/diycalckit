@@ -2078,3 +2078,38 @@ HTML 120/120, JSON-LD 332, 죽은링크 0, sitemap 120, llms 116 죽은링크 0,
 
 ## 현재 상태
 - 툴 45 / 블로그 48 / 프로젝트 20 / 허브 3 / 루트 4 = **120개 파일** (sitemap 120)
+
+---
+# 2026-12-21 세션
+
+## 데이터 (빙 중심, 구글 정지 지속 — 최종 크롤 07-21)
+- 빙 페이지: drywall 572노출/10클릭 **1.75%**(복귀 타이틀, 11-30판 1.54%보다 회복) / primer-coats 541/18 3.33% / gallon paint 242/3 **1.24%(1.76%→하락)** / contractor 208/7 3.37% / christmas 111/2 1.8% / grout 93/1 1.08%(혼합 타이틀, 정체) / **paint-cost-calculator 31/2 6.45%**(12-14 인건비 수정 후) / square-footage 52/2 / how-much-primer 52/2.
+- GA(11-23~12-20): 활성 210, bing 21명·26세션, yahoo 9, ddg 8, google 1, perplexity 1, Findly.tools 1. Singapore 92 크롤러성. paint-cost 계산기 12조회.
+- 구글: 발견됨-미색인 22→29, 크롤링됨-미색인 26→21. **새 쿼리 `deck mud calculator` 22노출, `deck mud calculator square feet` 15, `floor mud calculator` 8** (전용 페이지 없이 데크 글 등에 매칭).
+
+## 실행
+### 1) `tools/deck-mud-calculator.html` 신규 (계산기 46개째, cat flooring, 🚿)
+타이틀 "Deck Mud Calculator — Bags for a Shower Pan or Floor Mud Bed by Sq Ft".
+경쟁(everycalculators, calculator.academy, codingace, netlify 허브)은 면적×두께만 하거나 경사를 단순 평균. 회피 장치:
+- 둘레 수평 + 가장 먼 벽까지 1/4"/ft 기준 → 원형 배수구 평균두께 = 배수구 두께 + 상승분 2/3(배수구 위치 무관), 리니어 드레인 = +1/2. 중앙/편심(벽 거리 입력)/리니어.
+- 전통식(프리슬로프 + 라이너 + 균일 상부층 기본 1.5") vs 단일 경사층(막 방수) 분리.
+- 평면 floor mud 모드는 **sq ft 직접 입력**(`square feet` 쿼리 대응).
+- 제품 수율: Quikrete Floor Mud 60 lb 0.50 / 80 lb 0.66 cu ft, Deck Mud 50 lb 0.41 / 75 lb 0.62 (데이터시트). 직접 배합 4:1 = 마감 1 cu ft당 모래 50lb 2포 + 포틀랜드 약 23 lb.
+- 표 3개(샤워 크기별 8행 / 두께별 포대당 sq ft / 전통식 예시)는 계산 함수 출력으로 검산(42x60 포틀랜드 53→54 교정).
+- 내부 링크: cement-board 계산기(본문+관련), SLC 계산기(관련), cement-board-vs-greenboard 글("샤워 바닥은 시멘트보드가 아니라 경사 모르타르" 항목 추가).
+- 수익화: 욕실·타일 클러스터(시멘트보드→데크머드→타일→thinset→grout 동선 완성).
+### 2) `blog/how-many-coats-of-primer-do-i-need.html` (빙 클릭 1위)
+빙 롱테일(`mdf`, `metal primer`, `red to grey`, `dark wall`) 대응: 빠른참조 표 3행(MDF 면/절단면, 금속, 진한 색), 섹션 "MDF, Metal and Saturated Colors", FAQ "How many coats of primer does MDF need?"(HTML+JSON-LD).
+### 기타
+툴 개수 45→46(홈·허브), 푸터 121페이지 갱신(deck mud 추가, contractor payment schedule 제거), sitemap 121, llms 117.
+
+## 검증
+HTML 121/121, JSON-LD 335, 죽은링크 0, sitemap 121, llms 117 죽은링크 0, meta 깨짐 0, 계산기 46/46 jsdom, 신규 수동 검산(중앙·편심·리니어·전통식·평면), 7-gram 최고 0.5%(tools/index 제외 0.04%).
+
+## 다음 세션 지침 (12-28)
+1. gallon paint CTR 1.24% 계속 하락이면 타이틀 조정 검토(`how much will a gallon of paint paint` 커버리지 문구).
+2. grout 혼합 타이틀 1주 더 관찰. drywall 복귀 타이틀 유지.
+3. deck mud 신규 페이지 빙 노출 여부. 크리스마스는 시즌 종료 → 1월 실내 리모델(페인트·바닥·욕실) 집중.
+
+## 현재 상태
+- 툴 46 / 블로그 48 / 프로젝트 20 / 허브 3 / 루트 4 = **121개 파일** (sitemap 121)

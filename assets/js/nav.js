@@ -19,6 +19,7 @@ gtag('config', GA_ID);
 
 // ── 툴 목록 ─────────────────────────────────────────────────
 const TOOLS = [
+  { name: "Deck Mud Calculator — Bags for a Shower Pan or Floor Mud Bed by Sq Ft", url: "/tools/deck-mud-calculator.html" },
   { name: "Cement Board Calculator for Showers & Tub Surrounds — Sheets, Screws, Tape", url: "/tools/cement-board-calculator.html" },
   { name: "Self-Leveling Compound Calculator — Bags for Concrete or Plywood", url: "/tools/self-leveling-compound-calculator.html" },
   { name: "Garage Insulation Calculator — Bags for Walls, Ceiling & the House Wall", url: "/tools/garage-insulation-calculator.html" },
